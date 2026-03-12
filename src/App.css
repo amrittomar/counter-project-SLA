@@ -1,0 +1,10 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* removed logo styles since not used */
+
+.App-header {
+  /* kept minimal in case used in future */
+}
